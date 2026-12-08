@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Баҳои мис — маълумоти умумӣ ва нархҳои намунавӣ">
+<title>Баҳои мис</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="cabecera">
+  <a class="marca" href="#inicio">Баҳои мис</a>
+  <button class="menu-boton" aria-label="Меню" aria-expanded="false">☰</button>
+  <nav class="menu">
+    <a href="#inicio">Асосӣ</a>
+    <a href="#narx">Нархҳо</a>
+    <a href="#malumot">Маълумот</a>
+    <a href="#tamos">Тамос</a>
+  </nav>
+</header>
+
+<main>
+  <section id="inicio" class="portada">
+    <img src="imagenes/portada.svg" alt="Сими мисӣ" width="1200" height="600">
+    <div class="portada-texto">
+      <p class="yorliq">Навсозӣ: <time data-hoy></time></p>
+      <h1>Баҳои мис</h1>
+      <p>Маълумоти содда дар бораи нархи мис ва намуди металлҳои рангин. Барои нархи дақиқ бо фурӯшанда тамос гиред.</p>
+      <a class="boton" href="#narx">Дидани нархҳо</a>
+    </div>
+  </section>
+
+  <section id="narx" class="bloque">
+    <h2>Нархҳои намунавӣ</h2>
+    <p class="nota">Ин нархҳо намунавӣ мебошанд. Нархи воқеӣ аз бозор ва сифати металл вобаста аст.</p>
+    <div class="jadval-quti">
+      <table class="jadval">
+        <thead>
+          <tr>
+            <th>Намуд</th>
+            <th>Воҳид</th>
+            <th>Нарх (намуна)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Миси тоза (категорияи баланд)</td>
+            <td>1 кг</td>
+            <td class="narx">95 сомонӣ</td>
+          </tr>
+          <tr>
+            <td>Миси омехта</td>
+            <td>1 кг</td>
+            <td class="narx">85 сомонӣ</td>
+          </tr>
+          <tr>
+            <td>Сими мисӣ (бе изолятсия)</td>
+            <td>1 кг</td>
+            <td class="narx">90 сомонӣ</td>
+          </tr>
+          <tr>
+            <td>Сими мисӣ (бо изолятсия)</td>
+            <td>1 кг</td>
+            <td class="narx">60 сомонӣ</td>
+          </tr>
+          <tr>
+            <td>Биринҷ</td>
+            <td>1 кг</td>
+            <td class="narx">55 сомонӣ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="malumot" class="bloque">
+    <h2>Маълумоти кӯтоҳ</h2>
+    <div class="rejilla">
+      <article class="tarjeta">
+        <h3>Миси тоза</h3>
+        <p>Миси бидуни омехта, одатан ранги сурхи равшан дорад. Нархи баландтаринро дорад.</p>
+      </article>
+      <article class="tarjeta">
+        <h3>Чӣ таъсир мерасонад?</h3>
+        <p>Ба нарх сифати металл, вазн, талаботи бозор ва нархи ҷаҳонии мис таъсир мерасонанд.</p>
+      </article>
+      <article class="tarjeta">
+        <h3>Маслиҳат</h3>
+        <p>Пеш аз фурӯш металлро аз изолятсия ва ҷузъҳои дигар ҷудо кунед — нарх беҳтар мешавад.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="tamos" class="bloque">
+    <h2>Тамос</h2>
+    <p>Барои маълумоти бештар ё нархи дақиқ занг занед ё паём нависед.</p>
+    <p class="tamos-qator">
+      <a class="boton" href="tel:+992000000000">Занг задан</a>
+      <a class="boton boton-rushan" href="https://wa.me/992000000000">WhatsApp</a>
+    </p>
+    <p class="nota">Рақами телефонро бо рақами худ иваз кунед.</p>
+  </section>
+</main>
+
+<footer class="pie">
+  <p>© <span data-anio></span> Баҳои мис · Сохта дар Hefesto</p>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>
